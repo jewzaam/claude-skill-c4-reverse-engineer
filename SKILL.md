@@ -4,7 +4,6 @@ description: >
   Reverse-engineer C4 architecture diagrams (Context, Container, Component) and a behavioral
   specification from a codebase. Produces documentation of WHAT the system does — not how it's
   coded.
-disable-model-invocation: true
 allowed-tools: Bash(${CLAUDE_SKILL_DIR}/scripts/*), Bash(python ${CLAUDE_SKILL_DIR}/scripts/*), Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/*), Read(${CLAUDE_SKILL_DIR}/references/*)
 
 ---
